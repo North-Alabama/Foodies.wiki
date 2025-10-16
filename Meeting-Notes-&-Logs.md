@@ -1,1 +1,3 @@
-# October 16th Meeting
+# October 16th, 2025, Meeting
+> Meeting sign in sheet: 
+- Matthew Landon Andrews
