@@ -12,8 +12,8 @@
 
 # Joshua Bradley
 * **Bio**: I am from Birmingham, Alabama, and I am a senior. A fun fact about me is that I love playing escape rooms and solving puzzles. Also, I enjoy watching sports, particularly baseball (go Cubs!) and football (Roll Tide!). 
-* **Enneagram Type**:
-* **Learning Style**:
+* **Enneagram Type**: 3w2
+* **Learning Style**: I tend to lean more towards hands-on learning. I also find it helpful to write down notes and listen to the lecture again to fully grasp the topic.
 * **Major/Career Goal**: I am an IT major concentrating in HCI/UX. I want to pursue a role in UX Design, more specifically, interaction design. 
 
 # Paridhi Malhotra
