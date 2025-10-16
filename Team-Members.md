@@ -6,7 +6,7 @@
 
 # Bella Archer
 * **Bio**: I was born and raised here in Florence, Alabama. I am currently in my senior year. A fun fact about me is that I enjoy playing video games and watching TV/Movies, especially animations. Some of my favorite games are Portal 2, Stardew Valley, and Legend of Zelda: Breath of the Wild.
-* **Enneagram Type**: Type 9 - (9w1, 2w3)
+* **Enneagram Type**: Type 9: (9w1, 2w3)
 * **Learning Style**:
 * **Major/Career Goal**: I am an IT major with a concentration in HCI/UX. My primary goal once I graduate is to build a career in the UX/UI field as a UX Designer.
 
