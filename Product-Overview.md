@@ -1,1 +1,50 @@
 # Product Overview
+## Brief Summary:
+
+-_SnackChat is a full stack web application that is designed to make the discovery of food smarter, easier, and more interactive. You are able to upload a picture to the app, then the app will use an Open Api Ai system to recognize what that food is and provides the user with recipes, nutrition facts and other information about the image of the food you have uploaded._
+
+## **Why this app exists:**
+
+-This app gives the user the ability to be a food genuine and really appreciate the love for all types of food. This app allows the user any nutritional information about the photo he/she has uploaded, which could be used for health reason or just a simple reason to lose or gain a certain amount of weight. This app is able to give you the correct grams of carbs, fats, proteins, and sugars that the food has to offer. This app also gives suggestions on what recipes to cook when using the type of food you have uploaded. It will give you a list of the top recipes that are used for this food type by writing it out in plaintext format or adding a directly link to the recipe itself. This app will allow you to know any possible information you require about the food image you have uploaded and will better your knowledge and understanding of certain foods, offering great promise to the culinary field. 
+
+## **Goals of this App:**
+
+1. Promote Genuine Food Appreciation.
+2. Support Health and Nutrition Awareness.
+3. Inspire Creative Cook.
+4. Enhance Food knowledge and education.
+5. Contribute to the Culinary and Health Community. 
+
+## **Target Audience:**
+> Ages 18-30 is the target audience, with also a slight audience past the range of 30 due to its health benefits and nutrition overview. These are our target audience, for the simple reason being that the younger generations are don't have to worry about the commodity of cooking and you see a greater respect for food the older you get. We could tap into this wide range of audiences because are app can help benefit the fitness world in younger teens, the valuable information for the older generations who are making the dinners every night for the younger generation, and the older generation to keep track of their health and ensure that have a healthy diet.  
+
+# **Use Cases:**
+
+## 1. Tracking Personal Nutrition:
+**Scenario:**
+A user uploads a photo of their meal to understand its nutritional value.
+
+**Goal:**
+To get a accurate breaking down of that foods calories, carbs, fats, protiens, and sugars to track his/her daily intake.
+
+**Outcome:**
+This allows users to manage weight, build muscle, or maintian a balanced diet through AI generated nutritional data.
+
+
+## 2. Food Recognition & Education
+**Secenario:**
+A culinary student uploads a picture of an unfamiliar dish.
+
+**Goal:**
+This app spits out information on what the food is, its ingredients, and its typical nutritional composition.
+
+**Outcome:**
+Increases knowledge of gloabl cuisines and improves food literacy.
+
+
+
+
+
+
+
+
