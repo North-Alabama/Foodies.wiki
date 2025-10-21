@@ -21,3 +21,12 @@
 * **Enneagram Type**: Type 5
 * **Learning Style**: Reflective and logical; I learn best through structured challenges, hands-on problem solving, and real-world application
 * **Major/Career Goal**: Pursuing a BS in Information Technology with a concentration in Cybersecurity; aiming to become a Cybersecurity Analyst or SOC Specialist, with a strong interest in digital defense and threat prevention
+
+
+
+| Name | Role | Bio | Enneagram/MBTI | Opportunities | Career Path |
+|------|------|-----|----------------|---------------|-------------|
+| Matthew Landon Andrews | Frontend Dev | CIS Major and Minor in Cybersecurity | Type 2 - The Helper, The Altruist | Great collaborator, avoids conflict with teamates | Pentester |
+| Bella Archer | Backend Dev | IT major with a concentration in UX Design | Type 9 - The Peacemaker, The Mediator | Great Communication, Loves to work with others | UX/UI Designer |
+| Joshua Bradley | UX Designer | IT major, concentration in HCI/UX | Type 2 - The Helper, The Altruist | Loves working in teams, willing to compromise when conflict arises | UX/Interaction Designer |
+| Paridhi Malhotra | Security Analyst / Backend Dev | BS in IT with a concentration in Cybersecurity | Type 5 - The Investigator (INTJ) | Analytical thinker, excels in problem solving and structured planning | Cybersecurity Analyst / SOC Specialist |
