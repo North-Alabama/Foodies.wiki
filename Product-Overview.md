@@ -46,9 +46,23 @@ Increases knowledge of gloabl cuisines and improves food literacy.
 1. ![Recipfy Interface](https://github.com/mandrews3/Foodies/blob/main/screenshots/Screenshot%202025-10-20%20222030.png)
 
    *Source:* Recipfy Interface
+   
    *Notes:* Has a very clean layout and show the AI processing the image to create a list of nutrition facts about the food, allows user to take a direct picture of the food, but with our app we will be able to upload an image. 
 
+2. ![]()
 
+
+   *Source:* 
+
+   *Notes:*
+
+
+3. ![]()
+
+
+   *Source:* 
+
+   *Notes:*
 
 
 
