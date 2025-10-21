@@ -24,7 +24,7 @@ Worked on the team app proposal. This included building the wiki, readme, and ta
 
 -Joshua Bradley (Virtual)
 
--Paridhi Malhotra (Absent)
+-Paridhi Malhotra (Virtual)
 
 > Meeting Notes:
 
