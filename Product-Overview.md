@@ -49,12 +49,12 @@ Increases knowledge of gloabl cuisines and improves food literacy.
    
    *Notes:* Has a very clean layout and show the AI processing the image to create a list of nutrition facts about the food, allows user to take a direct picture of the food, but with our app we will be able to upload an image. 
 
-2. ![]()
+2. ![Food Tracking App](https://github.com/mandrews3/Foodies/blob/main/screenshots/janfeb24_apps_hero_700x530.jpg)
 
 
-   *Source:* 
+   *Source:* Center For Science In The Public Interest
 
-   *Notes:*
+   *Notes:* This mockup app interface show the ability to take a picture of a food and it allow you to access the calories, proteins, fats, carbs, and sugars. This could be a potential implementation of our app the pulls up the same information in a different format. 
 
 
 
