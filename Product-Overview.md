@@ -61,7 +61,7 @@ Increases knowledge of gloabl cuisines and improves food literacy.
 1. ![Food Ordering Takeway App]()
 
 
-   *Source:* Appinstiture
+   *Source:* Appinstitute
    
    *Notes:* This is a cool interface design but for our app we aren't so much focused on the food ordering service, but more as an app to where you can only retrieve information from the photo. This app will not have a way to order food from different companies. 
 
