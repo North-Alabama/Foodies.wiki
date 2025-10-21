@@ -56,6 +56,15 @@ Increases knowledge of gloabl cuisines and improves food literacy.
 
    *Notes:* This mockup app interface show the ability to take a picture of a food and it allow you to access the calories, proteins, fats, carbs, and sugars. This could be a potential implementation of our app the pulls up the same information in a different format. 
 
+## Bad Example
+
+1. ![Food Ordering Takeway App]()
+
+
+   *Source:* Appinstiture
+   
+   *Notes:* This is a cool interface design but for our app we aren't so much focused on the food ordering service, but more as an app to where you can only retrieve information from the photo. This app will not have a way to order food from different companies. 
+
 
 
 
