@@ -1,3 +1,7 @@
+# Team FOODIES Meetin Log
+
+OCt 21 see issue #10
+
 # October 16th, 2025
 > Meeting sign in sheet:
 ## 12:30 pm - 2:00 pm
