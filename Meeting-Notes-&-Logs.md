@@ -1,6 +1,6 @@
 # Team FOODIES Meetin Log
 
-OCt 21 see issue #10
+OCt 21 see [issue TEN](https://github.com/mandrews3/Foodies/issues/14)
 
 # October 16th, 2025
 > Meeting sign in sheet:
