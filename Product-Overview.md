@@ -43,7 +43,7 @@ Increases knowledge of gloabl cuisines and improves food literacy.
 
 ## Requirement Artifacts
 
-1. ![Recipfy Interface]()
+1. ![Recipfy Interface](https://github.com/mandrews3/Foodies/blob/main/screenshots/Screenshot%202025-10-20%20222030.png)
    *Source:* Recipfy Interface
 
 
