@@ -58,7 +58,7 @@ Increases knowledge of gloabl cuisines and improves food literacy.
 
 ## Bad Example
 
-1. ![Food Ordering Takeway App]()
+1. ![Food Ordering Takeway App](https://github.com/mandrews3/Foodies/blob/main/screenshots/takeaway-app-food-ordering-menu.png)
 
 
    *Source:* Appinstitute
