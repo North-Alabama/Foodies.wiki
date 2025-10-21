@@ -17,7 +17,7 @@
 * **Major/Career Goal**: I am an IT major concentrating in HCI/UX. I want to pursue a role in UX Design, more specifically, interaction design. 
 
 # Paridhi Malhotra
-* **Bio**: International student from India with a strong passion for sports. A 7-time national medalist in boxing, known for discipline, focus, and resilience — qualities that also shine in tech teamwork and development.
+* **Bio**: I’m an international student from India with a deep passion for sports and technology. As a 7-time national medalist in boxing, I bring a high level of discipline, strategic thinking, and perseverance to everything I do — qualities that seamlessly translate into my work in tech. I thrive in fast-paced, goal-driven environments and enjoy collaborating with diverse teams to solve meaningful problems.
 * **Enneagram Type**: Type 5
-* **Learning Style**: Reflective and logical; thrives in structured, problem-solving environments and hands-on learning
-* **Major/Career Goal**: BS in Information Technology with a concentration in Cybersecurity; aspiring Cybersecurity Analyst or SOC Specialist
+* **Learning Style**: Reflective and logical; I learn best through structured challenges, hands-on problem solving, and real-world application
+* **Major/Career Goal**: Pursuing a BS in Information Technology with a concentration in Cybersecurity; aiming to become a Cybersecurity Analyst or SOC Specialist, with a strong interest in digital defense and threat prevention
