@@ -1,1 +1,1 @@
-Welcome to the Team-Project-2 wiki!
+Welcome to the Foodies wiki!
