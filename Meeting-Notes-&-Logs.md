@@ -1,22 +1,7 @@
 # Team FOODIES Meetin Log
 
-OCt 21 see [issue TEN](https://github.com/mandrews3/Foodies/issues/14)
+OCT 16th, 2025 see [Issue 1](https://github.com/mandrews3/Foodies/issues/16#issue-3545891942)
 
-# October 16th, 2025
-> Meeting sign in sheet:
-## 12:30 pm - 2:00 pm
- 
--Matthew Landon Andrews
-
--Isabella Archer
-
--Joshua Bradley
-
--Paridhi Malhotra (Absent) 
-
-> Meeting Notes:
-
-Worked on the team app proposal. This included building the wiki, readme, and taking the Enneagram personality test. 
 
 # October 16th, 2025
 > Meeting sign in sheet: 
