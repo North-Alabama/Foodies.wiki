@@ -6,7 +6,7 @@ OCT 19th, 2025 see [Issue 2](https://github.com/mandrews3/Foodies/issues/17#issu
 
 OCT 23rd, 2025 see [Issue 3](https://github.com/mandrews3/Foodies/issues/18)
 
-NOV 6th, 2025 see []()
+NOV 6th, 2025 see [Issue 4](https://github.com/mandrews3/Foodies/issues/21)
 
 
 
