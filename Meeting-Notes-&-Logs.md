@@ -1,4 +1,4 @@
-# Team FOODIES Meetin Log
+# Team FOODIES Meeting Log
 
 OCT 16th, 2025 see [Issue 1](https://github.com/mandrews3/Foodies/issues/16#issue-3545891942)
 
